@@ -1,5 +1,5 @@
-*Нужно брать pdf-lib а не @pdf-lib/core и с SVG не работает, а так норм пример
-
+*Нужно брать pdf-lib а не @pdf-lib/core и с SVG не работает, а так норм пример*
+```js
 const { PDFDocument, rgb } = require('@pdf-lib/core');
 const fs = require('fs');
 
@@ -32,3 +32,4 @@ page.drawSvgPath(svgImage, {
 // Сохранение изменений в PDF-файле
 const modifiedPdfBytes = await pdfDoc.save();
 fs.writeFileSync('output.pdf', modifiedPdfBytes);
+```
